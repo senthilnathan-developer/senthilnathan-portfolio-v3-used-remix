@@ -8,51 +8,18 @@ export function meta({}: Route.MetaArgs) {
   ];
 }
 
-const skillCategories = [
-  {
-    category: "Frontend",
-    icon: "⚛️",
-    skills: [
-      { name: "HTML5", level: 96 },
-      { name: "CSS3", level: 95 },
-      { name: "SASS", level: 90 },
-      { name: "JavaScript", level: 93 },
-      { name: "Bootstrap", level: 91 },
-    ],
-  },
-  {
-    category: "Frameworks & UI",
-    icon: "🔧",
-    skills: [
-      { name: "React.js", level: 92 },
-      { name: "Firebase", level: 88 },
-      { name: "Figma", level: 90 },
-      { name: "Canva", level: 89 },
-      { name: "Responsive Design", level: 94 },
-    ],
-  },
-  {
-    category: "Automation & Scripting",
-    icon: "🛠️",
-    skills: [
-      { name: "Python", level: 88 },
-      { name: "Zoho Applications", level: 97 },
-      { name: "Zoho Creator", level: 98 },
-      { name: "Workflow Automation", level: 95 },
-      { name: "Form Design", level: 94 },
-    ],
-  },
-  {
-    category: "Professional Strengths",
-    icon: "🎯",
-    skills: [
-      { name: "Problem Solving", level: 95 },
-      { name: "Attention to Detail", level: 94 },
-      { name: "Collaboration", level: 90 },
-      { name: "Communication", level: 89 },
-      { name: "Dedication", level: 96 },
-    ],
-  },
+const allSkills = [
+  "HTML5",
+  "CSS3",
+  "SASS",
+  "JavaScript",
+  "Bootstrap",
+  "React.js",
+  "Firebase",
+  "Canva",
+  "Figma",
+  "Python",
+  "Zoho Applications"
 ];
 
 export default function Skills() {
@@ -81,52 +48,29 @@ export default function Skills() {
           </div>
 
           {/* Skills Grid */}
-          <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8 mb-16">
-            {skillCategories.map((skillCategory, index) => (
-              <div
-                key={index}
-                className="animate-fade-in-up"
-                style={{ animationDelay: `${index * 75}ms` }}
-              >
-                <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-8 hover:shadow-2xl transition-all duration-300 transform hover:scale-105">
-                  <div className="flex items-center mb-8">
-                    <div className="text-4xl mr-4">{skillCategory.icon}</div>
-                    <h3 className="text-2xl font-bold text-gray-900 dark:text-white">
-                      {skillCategory.category}
-                    </h3>
+          <div className="bg-white dark:bg-gray-800 rounded-3xl border-2 border-gray-300 dark:border-gray-700 shadow-lg p-12 mb-16 animate-fade-in-up">
+            <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-8">
+              {allSkills.map((skill, index) => (
+                <div
+                  key={index}
+                  className="flex items-center gap-3 animate-fade-in-up"
+                  style={{ animationDelay: `${index * 50}ms` }}
+                >
+                  <div className="w-6 h-6 rounded-full bg-gradient-to-r from-blue-600 to-purple-600 flex items-center justify-center flex-shrink-0">
+                    <svg className="w-4 h-4 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
+                    </svg>
                   </div>
-
-                  <div className="space-y-6">
-                    {skillCategory.skills.map((skill, skillIndex) => (
-                      <div key={skillIndex}>
-                        <div className="flex justify-between items-center mb-2">
-                          <span className="text-gray-900 dark:text-white font-semibold">
-                            {skill.name}
-                          </span>
-                          <span className="text-blue-600 dark:text-blue-400 font-bold">
-                            {skill.level}%
-                          </span>
-                        </div>
-                        <div className="h-3 bg-gray-200 dark:bg-gray-700 rounded-full overflow-hidden">
-                          <div
-                            className="h-full bg-gradient-to-r from-blue-600 to-purple-600 rounded-full transition-all duration-1000 ease-out animate-skill-bar"
-                            style={{
-                              width: `${skill.level}%`,
-                              animation: `skill-bar 1.5s ease-out forwards`,
-                              animationDelay: `${skillIndex * 100}ms`,
-                            }}
-                          />
-                        </div>
-                      </div>
-                    ))}
-                  </div>
+                  <span className="text-lg font-semibold text-gray-900 dark:text-white">
+                    {skill}
+                  </span>
                 </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
 
           {/* Expertise Section */}
-          <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-12 animate-fade-in-up animation-delay-300">
+          <div className="bg-white dark:bg-gray-800 rounded-xl shadow-lg p-12">
             <h2 className="text-3xl font-bold text-gray-900 dark:text-white mb-8">
               Areas of Expertise
             </h2>
@@ -134,7 +78,7 @@ export default function Skills() {
             <div className="grid md:grid-cols-3 gap-8">
               {[
                 {
-                  title: "UI Development",
+                  title: "Web Development",
                   description:
                     "Building responsive and user-centric interfaces with clean layouts and accessible structure.",
                   icon: "🌐",

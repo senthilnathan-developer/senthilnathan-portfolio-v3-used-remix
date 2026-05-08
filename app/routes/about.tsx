@@ -43,8 +43,8 @@ export default function About() {
             <div className="md:col-span-1 flex justify-center animate-fade-in-up animation-delay-150">
               <div className="relative w-64 h-64">
                 <div className="absolute inset-0 bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl animate-pulse-subtle transform hover:scale-105 transition-transform duration-300" />
-                <div className="absolute inset-2 bg-gray-900 dark:bg-gray-800 rounded-2xl flex items-center justify-center text-7xl">
-                  ✋
+                <div className="absolute inset-2 bg-gray-900 dark:bg-gray-800 rounded-2xl overflow-hidden">
+                  <img src="/senthilnathan-img.jpg" alt="Senthilnathan" className="w-full h-full object-cover" />
                 </div>
               </div>
             </div>

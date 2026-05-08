@@ -4,7 +4,7 @@ import { Navigation } from "../components/Navigation";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Senthilnathan | Full Stack Developer" },
+    { title: "Senthilnathan | Software Developer" },
     {
       name: "description",
       content:
@@ -69,18 +69,9 @@ export default function Home() {
             </div>
 
             {/* Right Side - Visual */}
-            <div className="hidden md:block relative h-96">
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl animate-float transform hover:scale-105 transition-transform duration-300">
-                <div className="absolute inset-1 bg-gray-900 dark:bg-gray-800 rounded-2xl overflow-hidden">
-                  <div className="h-full flex items-center justify-center">
-                    <div className="text-center space-y-4">
-                      <div className="text-6xl">💻</div>
-                      <p className="text-white font-bold text-2xl">
-                        Code & Create
-                      </p>
-                    </div>
-                  </div>
-                </div>
+            <div className="hidden md:block relative h-150 w-full">
+              <div className="absolute inset-0 bg-gradient-to-br from-blue-600 to-purple-600 rounded-2xl transition-transform duration-300 overflow-hidden">
+                <img src="/senthilnathan-img.jpg" alt="Senthilnathan" className="w-full h-full object-cover rounded-xl" />
               </div>
             </div>
           </div>

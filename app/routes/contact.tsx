@@ -42,7 +42,7 @@ export default function Contact() {
   const socialLinks = [
     {
       name: "Instagram",
-      href: "#",
+      href: "https://www.instagram.com/zenthxl_02/",
       delay: "animation-delay-150",
       icon: (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.9} className="w-6 h-6">
@@ -54,7 +54,7 @@ export default function Contact() {
     },
     {
       name: "Mail",
-      href: "#",
+      href: "mailto:eswarensenthil@gmail.com",
       delay: "animation-delay-300",
       icon: (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.9} className="w-6 h-6">
@@ -65,7 +65,7 @@ export default function Contact() {
     },
     {
       name: "LinkedIn",
-      href: "#",
+      href: "https://www.linkedin.com/in/senthilnathan-developer/",
       delay: "animation-delay-450",
       icon: (
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.9} className="w-6 h-6">
@@ -78,7 +78,7 @@ export default function Contact() {
     },
     {
       name: "GitHub",
-      href: "#",
+      href: "https://github.com/senthilnathan-developer",
       delay: "animation-delay-600",
       icon: (
         <svg viewBox="0 0 24 24" fill="currentColor" className="w-6 h-6">

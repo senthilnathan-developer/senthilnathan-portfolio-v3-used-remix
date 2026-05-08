@@ -14,16 +14,14 @@ const projects = [
     description:
       "Flight ticket booking website with Firebase integration.",
     tags: ["React", "Firebase", "Booking UI","Bootstrap"],
-    image: "✈️",
-    link: "#",
+    link: "https://aero-hub-v2.netlify.app/",
   },
   {
     title: "Nesavaali Thozhil",
     description:
       "The authentic website for buying sarees online.",
     tags: ["React", "E-Commerce", "Razorpay", "Cloudinary","Firebase","SaaS", "Material UI"],
-    image: "🧵",
-    link: "#",
+    link: "https://nesavaali-thozhil.onrender.com/",
   },
 ];
 
@@ -62,12 +60,6 @@ export default function Projects() {
                 style={{ animationDelay: `${index * 50}ms` }}
               >
                 <div className="h-full bg-white dark:bg-gray-800 rounded-xl shadow-lg hover:shadow-2xl transition-all duration-300 overflow-hidden transform hover:scale-105">
-                  {/* Image Container */}
-                  <div className="h-48 bg-gradient-to-br from-blue-600 to-purple-600 flex items-center justify-center overflow-hidden">
-                    <div className="text-7xl transform group-hover:scale-110 transition-transform duration-300">
-                      {project.image}
-                    </div>
-                  </div>
 
                   {/* Content */}
                   <div className="p-6 space-y-4">
